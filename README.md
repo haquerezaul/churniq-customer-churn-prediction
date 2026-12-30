@@ -119,6 +119,12 @@ streamlit run app.py
 - Dashboard enhancements
 - Deployment and monitoring
 
+## Live Demo
+
+Try ChurnIQ here:
+
+https://churniq-customer-churn-prediction-kreb9jrtuxauwc993ynyhr.streamlit.app/
+
 ## Author
 
 **Rezaul Haque**
